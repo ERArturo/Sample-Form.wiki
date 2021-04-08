@@ -89,7 +89,18 @@ Muestra un resumen con los archivos modificados y sus status
 
 ### Ejemplo de salida de `git status`
 ```
-    On branch master Your branch is ahead of 'origin/master' by 1 commit. (use "git push" to publish your local commits) Changes to be committed: (use "git restore --staged <file>..." to unstage) modified:   frontend/constants/mocks.js Changes not staged for commit: (use "git add <file>..." to update what will be committed) (use "git restore <file>..." to discard changes in working directory) modified:   frontend/package-lock.json modified:   frontend/package.json
+    On branch master Your branch is ahead of 'origin/master' by 1 commit.  
+    (use "git push" to publish your local commits)  
+    
+    Changes to be committed:  
+   (use "git restore --staged <file>..." to unstage)  
+       modified: frontend/constants/mocks.js  
+
+    Changes not staged for commit:  
+    (use "git add <file>..." to update what will be committed)  
+    (use "git restore <file>..." to discard changes in working directory) 
+       modified: frontend/package-lock.json  
+       modified:   frontend/package.json
 ```
 
 _`Nota`: En este ejemplo se observa que hay un commit realizado y al que aún no se le ha aplicado el comando `git push` además de las listas con los archivos modificados y sus status._
